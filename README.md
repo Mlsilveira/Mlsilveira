@@ -7,7 +7,7 @@ Computer Science student at UNIP with experience in enterprise systems analysis,
 
 I'm focused on building end-to-end software products, from backend APIs and databases to frontend applications, AI integrations, and cloud deployment.
 
-My long-term goal is to work at the intersection of **Software Engineering, Product Engineering, and Applied AI**, building reliable applications that solve real-world problems.
+My long-term goal is to become an **AI Engineer or Product Engineer**.
 
 ---
 
@@ -75,20 +75,6 @@ A personal project designed to centralize financial transactions and automate tr
 - Deployment using cloud services.
 
 **Stack:** Python · FastAPI · Supabase · PostgreSQL · Vercel
-
-### AI Job Matching Agent — In Planning
-
-An AI-powered application designed to automate job discovery and evaluate compatibility between job requirements and candidate profiles.
-
-**Planned capabilities:**
-- Collect job opportunities from multiple recruitment sources.
-- Extract and structure job requirements.
-- Compare job descriptions against candidate information.
-- Apply retrieval-augmented generation (RAG) techniques for contextual matching.
-- Generate compatibility assessments.
-- Support automated recruitment workflows.
-
-**Technical focus:** Python · LLMs · RAG · APIs · AI Agents · Workflow Automation
 
 ---
 

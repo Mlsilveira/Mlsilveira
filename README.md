@@ -25,56 +25,15 @@ I'm particularly interested in understanding how software works end to end — f
 
 ## Tech Stack
 
-### Languages
-Python · JavaScript · TypeScript · SQL
-
-### Backend & APIs
-FastAPI · Node.js · REST APIs
-
-### Frontend
-Angular · HTML · CSS
-
-### Databases
-PostgreSQL · Snowflake · Supabase
-
-### Cloud & Developer Tools
-AWS · GCP · Git · GitHub · Docker · Azure DevOps
-
-### AI & Computer Vision
-MediaPipe · Facial Landmark Detection · LLM APIs
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-9B8500?logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4B5563) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-4B5563) ![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Snowflake](https://img.shields.io/badge/Snowflake-1680A6?logo=snowflake&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1C8B61?logo=supabase&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-8C5A00) ![GCP](https://img.shields.io/badge/GCP-4285F4?logo=googlecloud&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1676A6?logo=docker&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D4) ![MediaPipe](https://img.shields.io/badge/MediaPipe-007C91) ![Facial Landmark Detection](https://img.shields.io/badge/Facial%20Landmark%20Detection-4B5563) ![LLM APIs](https://img.shields.io/badge/LLM%20APIs-4B5563)
 
 ---
 
 ## Featured Projects
 
-### MapFace — AI-Assisted Learning Application
+**[MapFace — AI-Assisted Learning Application](https://github.com/Mlsilveira/tcc-mapface)** — An academic project using computer vision to identify observable facial signals during independent study sessions, supporting students without making medical or psychological diagnoses.
 
-An academic project exploring how computer vision can identify observable facial signals during independent study sessions.
-
-The application focuses on supporting students through behavioral observations without making medical or psychological diagnoses.
-
-**Technical highlights:**
-- Angular frontend integrating MediaPipe Face Mesh for facial landmark detection.
-- Local processing of facial landmarks, prioritizing user privacy.
-- FastAPI backend for processing facial features and supporting application logic.
-- PostgreSQL for structured data storage.
-- Architecture designed to avoid sending raw video to cloud services.
-
-**Stack:** Angular · Python · FastAPI · MediaPipe · PostgreSQL · AWS
-
-### Personal Finance Platform — In Development
-
-A personal project designed to centralize financial transactions and automate transaction collection from mobile notifications.
-
-**Planned architecture:**
-- Android automation using MacroDroid to capture transaction notifications.
-- FastAPI backend receiving data through webhooks.
-- PostgreSQL database using Supabase.
-- User authentication and protected application endpoints.
-- Web interface for transaction visualization and financial tracking.
-- Deployment using cloud services.
-
-**Stack:** Python · FastAPI · Supabase · PostgreSQL · Vercel
+**Personal Finance Platform — In Development** — A personal project designed to centralize financial transactions and automate transaction collection from mobile notifications.
 
 ## Engineering Interests
 

@@ -3,7 +3,7 @@
 
 **Software Engineering | Full Stack Development | Applied AI**
 
-Computer Science student at UNIP with experience in enterprise systems analysis, application support, and software development.
+Full Stack Software Engineer focused on end-to-end software development and applied AI, with experience in enterprise systems analysis and application support.
 
 I'm focused on building end-to-end software products, from backend APIs and databases to frontend applications, AI integrations, and cloud deployment.
 
